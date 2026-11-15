@@ -1,0 +1,13 @@
+name = "Streams Reflowing"
+filename = "StreamsReflowing-1.20.1-forge-2.17.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oLS8HdJ1/versions/owOCYE7k/StreamsReflowing-1.20.1-forge-2.17.4.jar"
+hash-format = "sha512"
+hash = "4e977134249c3d5c8ee7ce7feb29f682fdaa92e72b62168a095ad004b7dc35844de72b01330b24994509058f86459cd6fed5b94e4e6e01844af4b77642d2e666"
+
+[update]
+[update.modrinth]
+mod-id = "oLS8HdJ1"
+version = "owOCYE7k"
