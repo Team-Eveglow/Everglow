@@ -33,6 +33,11 @@ ServerEvents.recipes(event => {
     'hearthandharvest:roasted_peanuts',
     'vintagedelight:roasted_peanut'
   );
+  event.replaceInput(
+    { input: 'hearthandharvest:cherry' },
+    'hearthandharvest:cherry',
+    'environmental:cherries'
+  );
   event.replaceOutput(
     { input: 'hearthandharvest:cotton' },
     'hearthandharvest:cotton',
